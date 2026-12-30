@@ -3,7 +3,7 @@ import {
   HydrationBoundary,
   QueryClient,
 } from "@tanstack/react-query";
-import { fetchNotes } from "@/lib/api";
+import { fetchNotes } from "@/lib/serverApi";
 import NotesClient from "./Notes.client";
 export const dynamic = "force-dynamic";
 import { tags } from "@/types/note";
